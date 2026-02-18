@@ -1,0 +1,22 @@
+bash-4.2$ file mystery2.data
+mystery2.data: ASCII text, with very long lines
+bash-4.2$ wc mystery2.data
+    762  458724 1831200 mystery2.data
+bash-4.2$ head -1 mystery2.data | wc
+      1     602    1810
+bash-4.2$ wc mystery1.data
+   500 250000 683865 mystery1.data
+bash-4.2$ head -1 mystery1.data | wc
+      1     500    1000
+bash-4.2$ wc mystery3.data
+   1472 1701632 6746336 mystery3.data
+bash-4.2$ head -1 mystery3.data | wc
+      1    1156    3468
+bash-4.2$ wc mystery4.data
+   500 250000 580908 mystery4.data
+bash-4.2$ head -1 mystery4.data | wc
+      1     500    2417
+bash-4.2$ wc mystery5.data
+   500 250500 630871 mystery5.data
+bash-4.2$ head -1 mystery5.data | wc
+      1     501    1002
